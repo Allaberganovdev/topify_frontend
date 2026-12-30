@@ -49,7 +49,7 @@ export function renderSplash(root) {
             <div class="splash-content">
 
                 <img
-                    src="/icons/topify.png"
+                    src="/icons/file_000000002ac091f8a55fb8e085527dd4.png"
                     alt="Topify"
                     class="splash-logo"
                 >
